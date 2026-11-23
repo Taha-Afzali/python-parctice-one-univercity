@@ -10,7 +10,7 @@ else:
 
 
 # 2. Draw a hollow square using nested for loops
-
+print('****************************************')
 
 
 for i in range(7):
@@ -29,6 +29,7 @@ i == n - 1	سطر آخر باشد.
 j == 0	ستون اول باشد.
 j == n - 1	ستون آخر باشد.
 '''
+print('****************************************')
 number = int(input("Enter a number: "))
 
 i = 1
