@@ -25,6 +25,24 @@ A menu-driven calculator that performs basic mathematical operations, including:
 - Power
 - Modulus
 
+### 3. Geometric Shapes – Object-Oriented Programming
+
+A menu-driven console application that calculates the area and perimeter of five geometric shapes using **Object-Oriented Programming (OOP)** concepts, including:
+
+- Square
+- Rectangle
+- Triangle
+- Diamond
+- Regular Octagon
+
+The project demonstrates:
+
+- Abstract Classes and Methods
+- Inheritance
+- Polymorphism
+- Encapsulation
+- Input Validation
+
 ## 🎯 Purpose
 
 The main purpose of this repository is to document and organize my university Python assignments and demonstrate my progress in learning Python programming.
